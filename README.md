@@ -7,6 +7,11 @@ Open the page on both devices, one shows a 4-digit code (and a QR code),
 you enter that code (or scan it) on the other the two devices then
 talk directly to each other over WebRTC. The file never touches the
 server; the server only helps the two devices find each other.
+The idea and product design are mine; 
+the code was built with AI assistance, 
+and I'm working through how the WebRTC connection and signaling server work.
+
+🔗 **Live Demo:** https://beam-sigma-jade.vercel.app/
 
 ```
 beam/
